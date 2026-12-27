@@ -135,7 +135,7 @@ room {
 //Room: KSP For processing Room annotations,Otherwise we will get Is Room annotation processor correctly configured? error
 dependencies {
     // Update: https://issuetracker.google.com/u/0/issues/342905180
-    add("kspCommonMainMetadata", "androidx.room:room-compiler:2.7.0-alpha04")
+    add("kspCommonMainMetadata", "androidx.room:room-compiler:2.8.5")
 }
 
 //Room: Make all source sets to depend on kspCommonMainKotlinMetadata:  Update: https://issuetracker.google.com/u/0/issues/342905180
