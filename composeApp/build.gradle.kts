@@ -10,7 +10,7 @@ plugins {
     kotlin("plugin.serialization") version "1.9.20"
 
     //Room Plugins
-    id("androidx.room") version "2.7.0-alpha05"
+    id("androidx.room") version "2.8.5"
     id("com.google.devtools.ksp") version "2.0.0-1.0.22"
 }
 
